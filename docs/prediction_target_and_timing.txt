@@ -1,0 +1,27 @@
+
+DIME LOGISTICS – PREDICTION TARGET AND TIMING
+
+1. Prediction target:
+   Late_Delivery
+
+2. Target definition:
+   1 = Delivered after 18:00 on the promised delivery date.
+   0 = Delivered at or before 18:00 on the promised delivery date.
+
+3. Eligible records:
+   Delivered shipments with valid actual delivery timestamps.
+
+4. Prediction timing:
+   Departed Origin Hub scan.
+
+5. Data quality findings:
+   30 exact duplicate departure records identified.
+   71 departure records have missing timestamps.
+
+6. Modelling decision:
+   Exclude records without valid departure timestamps from the
+   departure-time modelling dataset. Preserve the original data.
+
+7. Limitation:
+   The 18:00 deadline and prediction timing are working definitions
+   pending confirmation against the agreed business rules.
